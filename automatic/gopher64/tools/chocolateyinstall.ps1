@@ -3,11 +3,11 @@
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $exePath  = Join-Path $toolsDir 'gopher64.exe'
 
-$urlX64      = 'https://github.com/gopher64/gopher64/releases/download/v1.2.4/gopher64-windows-x86_64.exe'
-$checksumX64 = 'fb73db8e3f532b68c6fce0a0171f3683cb1899659664c683e50e59729d9ecb8f'
+$urlX64      = 'https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-windows-x86_64.exe'
+$checksumX64 = 'ce3cd47c52aab8da86188b31928e185780665482300092b3bf09f61e19700709'
 
-$urlArm64      = 'https://github.com/gopher64/gopher64/releases/download/v1.2.4/gopher64-windows-aarch64.exe'
-$checksumArm64 = '1b356e2baa3cdbb6075627baac9ecf18b98e090e5531b824eb68e3d0aaf9d3e7'
+$urlArm64      = 'https://github.com/gopher64/gopher64/releases/download/v1.2.6/gopher64-windows-aarch64.exe'
+$checksumArm64 = 'ce44c07f0dcd045eec9b00a0e1c836cd30a293ca30663a7bae5918c9013b8669'
 
 # Read the native OS architecture from the registry; $env:PROCESSOR_ARCHITECTURE
 # reports AMD64 when this script runs under x64 emulation on an ARM64 machine.
